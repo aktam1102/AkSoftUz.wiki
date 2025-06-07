@@ -1,0 +1,1 @@
+**![AkSoft.uz](https://img/Samarqand registon )**
